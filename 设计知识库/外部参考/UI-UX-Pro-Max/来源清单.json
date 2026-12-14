@@ -1,0 +1,394 @@
+{
+  "upstream": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2024 Next Level Builder",
+  "files": {
+    "LICENSE": {
+      "upstream_path": "LICENSE",
+      "upstream_sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
+      "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014"
+    },
+    "通用/styles.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/styles.csv",
+      "upstream_sha256": "a9b6cadbd1cb9e7cb8398a3b445e0691d01e42ed5e5efa60a5d0c08c99c8100d",
+      "upstream_rows": 89,
+      "rows": 89,
+      "sha256": "a9b6cadbd1cb9e7cb8398a3b445e0691d01e42ed5e5efa60a5d0c08c99c8100d"
+    },
+    "通用/colors.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/colors.csv",
+      "upstream_sha256": "f14cc97bc4c3527e6181b2ec3231704271249ca4ad56dcaa9bf562ab795a3dd7",
+      "upstream_rows": 194,
+      "rows": 194,
+      "sha256": "f14cc97bc4c3527e6181b2ec3231704271249ca4ad56dcaa9bf562ab795a3dd7"
+    },
+    "通用/typography.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/typography.csv",
+      "upstream_sha256": "321fc446e89024488ebae96dda93efc4d2307bd8bddb240857ad51364f6782c8",
+      "upstream_rows": 74,
+      "rows": 74,
+      "sha256": "321fc446e89024488ebae96dda93efc4d2307bd8bddb240857ad51364f6782c8"
+    },
+    "通用/google-fonts.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/google-fonts.csv",
+      "upstream_sha256": "1c8c3b2ea1faf6a1012da463756def8b3889db33f2226f0343bb4daa80307d03",
+      "upstream_rows": 1934,
+      "rows": 1934,
+      "sha256": "1c8c3b2ea1faf6a1012da463756def8b3889db33f2226f0343bb4daa80307d03"
+    },
+    "通用/icons.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/icons.csv",
+      "upstream_sha256": "50816c6012030178195a16ee481ebf58b47bd985d70e8ec58886cc83f6eddafc",
+      "upstream_rows": 105,
+      "rows": 105,
+      "sha256": "50816c6012030178195a16ee481ebf58b47bd985d70e8ec58886cc83f6eddafc"
+    },
+    "通用/motion.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/motion.csv",
+      "upstream_sha256": "f3fde3b915b2d9eeb7aed034ca728fc0a9cf497421b28ded07154dea69e66933",
+      "upstream_rows": 20,
+      "rows": 20,
+      "sha256": "f3fde3b915b2d9eeb7aed034ca728fc0a9cf497421b28ded07154dea69e66933"
+    },
+    "通用/ux-guidelines.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/ux-guidelines.csv",
+      "upstream_sha256": "03b89ae5e237ab2f23a2e9a7ecebd5d70e42776341d0d7eb7302393fbd79c26a",
+      "upstream_rows": 141,
+      "rows": 141,
+      "sha256": "03b89ae5e237ab2f23a2e9a7ecebd5d70e42776341d0d7eb7302393fbd79c26a"
+    },
+    "通用/app-interface.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/app-interface.csv",
+      "upstream_sha256": "331e7cf2c0b222d80c566c5f255c63cb339f65bfd02e471a720f28e4864a9f08",
+      "upstream_rows": 32,
+      "rows": 32,
+      "sha256": "331e7cf2c0b222d80c566c5f255c63cb339f65bfd02e471a720f28e4864a9f08"
+    },
+    "通用/charts.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/charts.csv",
+      "upstream_sha256": "80045f5793cbeca3b1373831851c992444a38967960cbba900c1472f1420e978",
+      "upstream_rows": 25,
+      "rows": 25,
+      "sha256": "80045f5793cbeca3b1373831851c992444a38967960cbba900c1472f1420e978"
+    },
+    "通用/landing.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/landing.csv",
+      "upstream_sha256": "9a2edd3bb676c2a58f00ade7a062e285222d4297bfd847c8d5b056f0dbbf52d0",
+      "upstream_rows": 34,
+      "rows": 34,
+      "sha256": "9a2edd3bb676c2a58f00ade7a062e285222d4297bfd847c8d5b056f0dbbf52d0"
+    },
+    "候选组合/products.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/products.csv",
+      "upstream_sha256": "2b78d254f0fe0cc137ee811df280215c257868df24d2041264624d01f747f511",
+      "upstream_rows": 194,
+      "rows": 194,
+      "sha256": "2b78d254f0fe0cc137ee811df280215c257868df24d2041264624d01f747f511"
+    },
+    "候选组合/ui-reasoning.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/ui-reasoning.csv",
+      "upstream_sha256": "60b8b1a0fc426d65c8d536fbd348e89e6c6484ab9cb54ddbcfe85b4339d960f9",
+      "upstream_rows": 194,
+      "rows": 194,
+      "sha256": "60b8b1a0fc426d65c8d536fbd348e89e6c6484ab9cb54ddbcfe85b4339d960f9"
+    },
+    "来源/data-provenance.json": {
+      "upstream_path": "src/ui-ux-pro-max/data/data-provenance.json",
+      "upstream_sha256": "4b5069b0956d5c8148c1d575f1cb6a50ebaaa8b04289429a057a51e68d35b861",
+      "sha256": "4b5069b0956d5c8148c1d575f1cb6a50ebaaa8b04289429a057a51e68d35b861"
+    },
+    "来源/google-font-licenses.json": {
+      "upstream_path": "src/ui-ux-pro-max/data/google-font-licenses.json",
+      "upstream_sha256": "35688523f2955795caa1a47c53b83099e60c1708461476f9cc3a050cf3b0148a",
+      "sha256": "35688523f2955795caa1a47c53b83099e60c1708461476f9cc3a050cf3b0148a"
+    },
+    "来源/phosphor-icons-upstream.json": {
+      "upstream_path": "src/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+      "upstream_sha256": "2399325233b277b5c97a80e6a5e8941154f5d057beee4e7613db87c87d700236",
+      "sha256": "2399325233b277b5c97a80e6a5e8941154f5d057beee4e7613db87c87d700236"
+    },
+    "技术栈/angular.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/angular.csv",
+      "upstream_sha256": "704be83f2bad30c7e6de01afb113ffa01e0c458762f48b7102f31ba2367b5553",
+      "upstream_rows": 50,
+      "selection": "visual-guidance",
+      "rows": 19,
+      "sha256": "5e48f897b272ea9a9a0b76c9f946e98e0f5a944e87dc5d7b6d90ba4e29777420"
+    },
+    "技术栈/astro.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/astro.csv",
+      "upstream_sha256": "2c2f55fadaafc05e04cc321c8194a1a28b656e6757fe2ba316f41b16428299c6",
+      "upstream_rows": 53,
+      "selection": "visual-guidance",
+      "rows": 14,
+      "sha256": "3ac7f076bf61d40dbddef5c02cdd4bfa667fdaef1339a99db4e4dc27fd96dd24"
+    },
+    "技术栈/avalonia.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/avalonia.csv",
+      "upstream_sha256": "442fca14675a020683473e7e49f08abb27b9df0765c80efe54aef61f1a4ac258",
+      "upstream_rows": 56,
+      "selection": "visual-guidance",
+      "rows": 25,
+      "sha256": "7b874141aec186c1df1434cc2a005dd972044da06d4ef5968ab1ef24be8d7313"
+    },
+    "技术栈/flutter.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/flutter.csv",
+      "upstream_sha256": "64dba0ac17349f28bce517a0f5f48c54d9ed2e487ec0c0258303463b382f41a0",
+      "upstream_rows": 52,
+      "selection": "visual-guidance",
+      "rows": 32,
+      "sha256": "1bb823371edcf01cbc3193227696b4e687f78e0805706895e1ce6d8a754f5fb3"
+    },
+    "技术栈/html-tailwind.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+      "upstream_sha256": "d05a581d20af57b8ca0104a6d31d90a07c437d500662a96c3029fc2f9a4678ee",
+      "upstream_rows": 59,
+      "selection": "visual-guidance",
+      "rows": 50,
+      "sha256": "2073b89f09995829100690a35e605592841dba88f188f550fdc73e8dd0098960"
+    },
+    "技术栈/javafx.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/javafx.csv",
+      "upstream_sha256": "2e819b8d5abdd23ad4dae0991650fdb57af497aabd68b37463aa9c442944c869",
+      "upstream_rows": 75,
+      "selection": "visual-guidance",
+      "rows": 42,
+      "sha256": "c08caa32c1788153826c14cd68f3ee570fac48b4acc4fa4cbb9291cd7f191c5a"
+    },
+    "技术栈/jetpack-compose.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+      "upstream_sha256": "557d6c6e7be9f68184c546655c65c46831d7558325b7f5652f13b3d1985e7b3f",
+      "upstream_rows": 52,
+      "selection": "visual-guidance",
+      "rows": 23,
+      "sha256": "b3df5de4ef5e8b1199264803f2ae1896b324187eb6dc274e0a21fef447e22e38"
+    },
+    "技术栈/laravel.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/laravel.csv",
+      "upstream_sha256": "854ea4daa5fc61292d22235ad33b49ba3fe22423c3de8d3cb03758ffed3b59f9",
+      "upstream_rows": 50,
+      "selection": "visual-guidance",
+      "rows": 17,
+      "sha256": "75714904579dd250276ba5d0d887a4fef5e237b7b0c6f40c8179518cec47b61d"
+    },
+    "技术栈/nextjs.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/nextjs.csv",
+      "upstream_sha256": "ecd2c27b2ea0127d203ae726060efcdd7335b5e83f96b99e4f3befbbfeebd5a4",
+      "upstream_rows": 60,
+      "selection": "visual-guidance",
+      "rows": 11,
+      "sha256": "ac1b068af1eeb0cfb7f3b9f83ee00b2818080ca91481b516b21ee0f22e0664eb"
+    },
+    "技术栈/nuxt-ui.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+      "upstream_sha256": "9c0179d559abe39ad63b958b54cb29c82be1dd20706430476096ea8967bfa328",
+      "upstream_rows": 83,
+      "selection": "visual-guidance",
+      "rows": 64,
+      "sha256": "607645edbdac1c68de4d8b544b92f07a5ad4cfe906bb55894890870bb956343d"
+    },
+    "技术栈/nuxtjs.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+      "upstream_sha256": "3d9b54ed2d151bd9c86e9e5609b8a6f88a00c4c52fa601a30af96c49b2c4d176",
+      "upstream_rows": 67,
+      "selection": "visual-guidance",
+      "rows": 8,
+      "sha256": "ec86b5eae41f86edadfee4a1d04fe76ab6c4391d5eb7437362858b3a863ed954"
+    },
+    "技术栈/pyside6-qss.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+      "upstream_sha256": "95c9f067dc6b250ea0b0eb6175ec41fc1e366524d6971202a4b71267518ea238",
+      "upstream_rows": 68,
+      "selection": "visual-guidance",
+      "rows": 57,
+      "sha256": "b49971a1ff8c71b89ca9a699eeebe6f38271fea53e07e2db889d19a746601c9f"
+    },
+    "技术栈/react-native.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/react-native.csv",
+      "upstream_sha256": "ba31dd9c0c04da6bc02a74448bf121f9c0728ae5ba3b4d47b487778b0a1135b5",
+      "upstream_rows": 51,
+      "selection": "visual-guidance",
+      "rows": 33,
+      "sha256": "63f289313a5225fd5fd20fc1d14a2dd9c7bc5eeddc3854a352dabc26f86b8033"
+    },
+    "技术栈/react.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/react.csv",
+      "upstream_sha256": "4dd176a9787e5c6306b5df94158d75955adcdc6edab41ce5286641a5842303c1",
+      "upstream_rows": 66,
+      "selection": "visual-guidance",
+      "rows": 16,
+      "sha256": "34d60af7b423bbc8110baa9434f8afcb9ad860ec25b94c51eb94634129b02fe2"
+    },
+    "技术栈/shadcn.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/shadcn.csv",
+      "upstream_sha256": "e56cfde5b74907836ac3582a4779d5b7f3d206a702ab81b8669a1b668c3eeb51",
+      "upstream_rows": 68,
+      "selection": "visual-guidance",
+      "rows": 57,
+      "sha256": "68d47595dc24649fad71e50821cfc6827f07358f1833eda54c97747bad8b41a2"
+    },
+    "技术栈/svelte.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/svelte.csv",
+      "upstream_sha256": "f6e379ba802941ba26b01d4ffbe3cd39120f2587659a1d93851c707f66bc13db",
+      "upstream_rows": 55,
+      "selection": "visual-guidance",
+      "rows": 11,
+      "sha256": "6aea431e9565ee589c6d7007da078e9ec7026873d02794163e7e96edcbfabbf0"
+    },
+    "技术栈/swiftui.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/swiftui.csv",
+      "upstream_sha256": "bdd9231ff3ad658f4e7c063e1eb49df2fd09ac8d90631a86df899b39833b9623",
+      "upstream_rows": 50,
+      "selection": "visual-guidance",
+      "rows": 30,
+      "sha256": "69fa8bbff0eb4d43dd4fdbd271016fbce3659a6330572f81058a24deeece2fe2"
+    },
+    "技术栈/threejs.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/threejs.csv",
+      "upstream_sha256": "155d583b9c64da0df4b6c6cb060c02eab222505e0734d6353da02c9e2b5d982b",
+      "upstream_rows": 53,
+      "selection": "visual-guidance",
+      "rows": 38,
+      "sha256": "6cdeb6a496fde5f1ee65e24d7b0be6c57afa56daea1c94b304b039b480f780da"
+    },
+    "技术栈/uno.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/uno.csv",
+      "upstream_sha256": "a0474363e4225b5367214d5675fd3e075f137026f9500f0d04357882ef4f6d48",
+      "upstream_rows": 59,
+      "selection": "visual-guidance",
+      "rows": 26,
+      "sha256": "a2a33b95f8518bd582faa103add8bab7477f9ac20388221b8b44e491559791a6"
+    },
+    "技术栈/uwp.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/uwp.csv",
+      "upstream_sha256": "c409f08c1fbba1f1029f1acaa554e7b4471cc85517a5751c9f2e62465badcd5c",
+      "upstream_rows": 55,
+      "selection": "visual-guidance",
+      "rows": 23,
+      "sha256": "7d1346b3f30c18b6518a2e2d8efed9d745a685c2cfaddb3aeb4fbef202563383"
+    },
+    "技术栈/vue.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/vue.csv",
+      "upstream_sha256": "b655f1ebb9dff2652d15981f31b1784c8a6d4759efd2815a14f3088257569f95",
+      "upstream_rows": 49,
+      "selection": "visual-guidance",
+      "rows": 11,
+      "sha256": "4a3a0a941c1f3dc3aff6d30660cb0b509c0b91cd9cd7447016d777bc4095db33"
+    },
+    "技术栈/winui.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/winui.csv",
+      "upstream_sha256": "e676dc1c13ee6c205c40b0746f1335150a346c7a49a0616d2545bc3d2c930c85",
+      "upstream_rows": 59,
+      "selection": "visual-guidance",
+      "rows": 26,
+      "sha256": "7270e18dcc11ecaf10f042f94d75a8db177910d2a8610f1caee0685545a6da3b"
+    },
+    "技术栈/wpf.csv": {
+      "upstream_path": "src/ui-ux-pro-max/data/stacks/wpf.csv",
+      "upstream_sha256": "9781a9950b20333637b30a02e498b7efca21b618a3eeb8665836f3ac6e974da7",
+      "upstream_rows": 56,
+      "selection": "visual-guidance",
+      "rows": 19,
+      "sha256": "f73ecc9f7dcb63f60b448727cf1dccced32b358583645fbd56c7e06d7641b795"
+    },
+    "品牌和图标/cip/deliverables.csv": {
+      "upstream_path": "cli/assets/skills/design/data/cip/deliverables.csv",
+      "upstream_sha256": "229912f35c2f5a790508ddd62270cc7a92a84694027025ea5a30f1fb5ba84b70",
+      "upstream_rows": 50,
+      "rows": 50,
+      "sha256": "229912f35c2f5a790508ddd62270cc7a92a84694027025ea5a30f1fb5ba84b70"
+    },
+    "品牌和图标/cip/industries.csv": {
+      "upstream_path": "cli/assets/skills/design/data/cip/industries.csv",
+      "upstream_sha256": "729b1dea6d6f39b0bc22a1e659584e7ca5cead75841146d599c9f8dc00d4da46",
+      "upstream_rows": 20,
+      "rows": 20,
+      "sha256": "729b1dea6d6f39b0bc22a1e659584e7ca5cead75841146d599c9f8dc00d4da46"
+    },
+    "品牌和图标/cip/mockup-contexts.csv": {
+      "upstream_path": "cli/assets/skills/design/data/cip/mockup-contexts.csv",
+      "upstream_sha256": "15d61cef16e6746d5aa665976f4de8074fedb64bfc5c7313a40eec1112a1d499",
+      "upstream_rows": 20,
+      "rows": 20,
+      "sha256": "15d61cef16e6746d5aa665976f4de8074fedb64bfc5c7313a40eec1112a1d499"
+    },
+    "品牌和图标/cip/styles.csv": {
+      "upstream_path": "cli/assets/skills/design/data/cip/styles.csv",
+      "upstream_sha256": "4e7f9e209bc90b60df62fd9843a1a73b365e54161dbd820b82817a8e512af4c4",
+      "upstream_rows": 20,
+      "rows": 20,
+      "sha256": "4e7f9e209bc90b60df62fd9843a1a73b365e54161dbd820b82817a8e512af4c4"
+    },
+    "品牌和图标/icon/styles.csv": {
+      "upstream_path": "cli/assets/skills/design/data/icon/styles.csv",
+      "upstream_sha256": "a4aa7d326ffe1e50961eb70e25a6351f45c0247cd245461fa1a27cdc72f903b4",
+      "upstream_rows": 15,
+      "rows": 15,
+      "sha256": "a4aa7d326ffe1e50961eb70e25a6351f45c0247cd245461fa1a27cdc72f903b4"
+    },
+    "品牌和图标/logo/colors.csv": {
+      "upstream_path": "cli/assets/skills/design/data/logo/colors.csv",
+      "upstream_sha256": "d60218f0705bb0f0b892a10468a5c8d9a44eef3d0262ef8df8970ba3fbab567a",
+      "upstream_rows": 55,
+      "rows": 55,
+      "sha256": "d60218f0705bb0f0b892a10468a5c8d9a44eef3d0262ef8df8970ba3fbab567a"
+    },
+    "品牌和图标/logo/industries.csv": {
+      "upstream_path": "cli/assets/skills/design/data/logo/industries.csv",
+      "upstream_sha256": "e58dda4b9d28851f70914f82c1d2a2cff626a991ca41076f64122f33cc8a6525",
+      "upstream_rows": 55,
+      "rows": 55,
+      "sha256": "e58dda4b9d28851f70914f82c1d2a2cff626a991ca41076f64122f33cc8a6525"
+    },
+    "品牌和图标/logo/styles.csv": {
+      "upstream_path": "cli/assets/skills/design/data/logo/styles.csv",
+      "upstream_sha256": "ea08bdfb7aa557f08d1b6299222423f948700f8e4029321acb58c8f83197bdf2",
+      "upstream_rows": 55,
+      "rows": 55,
+      "sha256": "ea08bdfb7aa557f08d1b6299222423f948700f8e4029321acb58c8f83197bdf2"
+    },
+    "演示文稿/slide-backgrounds.csv": {
+      "upstream_path": "cli/assets/skills/design-system/data/slide-backgrounds.csv",
+      "upstream_sha256": "d1bb701b87bef493d72974d6fac1087c8ba4e2df14185fe3e0c36a13fe35f3d1",
+      "upstream_rows": 10,
+      "rows": 10,
+      "sha256": "d1bb701b87bef493d72974d6fac1087c8ba4e2df14185fe3e0c36a13fe35f3d1"
+    },
+    "演示文稿/slide-charts.csv": {
+      "upstream_path": "cli/assets/skills/design-system/data/slide-charts.csv",
+      "upstream_sha256": "12ef876cd76e67a6553444bfa2ebf1d5d4d6216289d34db052a6e87421135033",
+      "upstream_rows": 25,
+      "rows": 25,
+      "sha256": "12ef876cd76e67a6553444bfa2ebf1d5d4d6216289d34db052a6e87421135033"
+    },
+    "演示文稿/slide-color-logic.csv": {
+      "upstream_path": "cli/assets/skills/design-system/data/slide-color-logic.csv",
+      "upstream_sha256": "ea68c737075f1615b2a7e461e2878c06bfe8f803dcabfbcc2977ffe5f9ec9ded",
+      "upstream_rows": 13,
+      "rows": 13,
+      "sha256": "ea68c737075f1615b2a7e461e2878c06bfe8f803dcabfbcc2977ffe5f9ec9ded"
+    },
+    "演示文稿/slide-layout-logic.csv": {
+      "upstream_path": "cli/assets/skills/design-system/data/slide-layout-logic.csv",
+      "upstream_sha256": "26b5b75782d5aba89836c0479acd3111cc69b67853db9c2259b30ac1e966bc62",
+      "upstream_rows": 15,
+      "rows": 15,
+      "sha256": "26b5b75782d5aba89836c0479acd3111cc69b67853db9c2259b30ac1e966bc62"
+    },
+    "演示文稿/slide-layouts.csv": {
+      "upstream_path": "cli/assets/skills/design-system/data/slide-layouts.csv",
+      "upstream_sha256": "95d558c1b7d2552d7a75402dc68facbd16125e574985851db5729d1145e14896",
+      "upstream_rows": 25,
+      "rows": 25,
+      "sha256": "95d558c1b7d2552d7a75402dc68facbd16125e574985851db5729d1145e14896"
+    },
+    "演示文稿/slide-typography.csv": {
+      "upstream_path": "cli/assets/skills/design-system/data/slide-typography.csv",
+      "upstream_sha256": "b96cd11dd4ff1dea8a9454b0b9e898e7f82f9243182f8f237af1f2c9b8824ce5",
+      "upstream_rows": 14,
+      "rows": 14,
+      "sha256": "b96cd11dd4ff1dea8a9454b0b9e898e7f82f9243182f8f237af1f2c9b8824ce5"
+    }
+  }
+}
