@@ -129,7 +129,7 @@ Record what is directly visible first, then identify what conditions would overt
 |---|---|
 | [AGENTS.md](AGENTS.md) | Task routing, required reading, and write-back conditions only; add new entry points only when a topic has distinct trigger criteria |
 | 设计基准 (Benchmarks) | [Foundational Aesthetic Principles](设计基准/原始审美原则.md) preserves the starting point; [Benchmark Version Index](设计基准/基准版本索引.md) separates philosophical snapshots from product baselines |
-| 临时经验沉淀 (Retrospectives) | The [retrospective index](临时经验沉淀/README.md) tracks observations awaiting review. Keep the original judgment, evidence and limits when classifying an entry |
+| 临时经验沉淀 (Retrospectives) | The [retrospective index](临时经验沉淀/README.md) provides de-identified examples. Keep pending reviews and project materials in a private workspace. Keep the original judgment, evidence and limits when classifying an entry |
 | 项目维护 (Maintenance) | [System Changelog](项目维护/体系变更记录.md) tracks recovery points. The [Health Check Log](项目维护/健康检查记录.md) records verified and unverified checks |
 | 设计理论 (Theory) | [Visual](设计理论/UI美感理论.md), [Interaction](设计理论/UI交互设计理论.md), [Cross-Domain Learning](设计理论/跨领域设计学习与迁移理论.md), and [Graphic Asset Fusion](设计理论/UI与平面素材融合理论.md) explain trade-offs; new inferences start as candidates |
 | 设计规范 (Guidelines) | Execution, exception handling, and acceptance criteria; shared parameters and cross-platform mappings live in [Design Variables & Tokens](设计规范/设计变量与Token规范.md) |
