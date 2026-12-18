@@ -1,4 +1,4 @@
-# SelfLearningDesign
+# SelfLearningDesign-Public
 
 **简体中文** · [English](README.en.md)
 
@@ -10,7 +10,7 @@
 ## 项目架构
 
 ```text
-SelfLearningDesign/
+SelfLearningDesign-Public/
 ├── README.md             项目全貌和使用指南（简体中文）
 ├── README.en.md          English overview and user guide
 ├── AGENTS.md             告诉 AI 如何按任务选读文档、记录结果
@@ -76,12 +76,12 @@ SelfLearningDesign/
 
 项目以 UTF-8 Markdown 为主，不依赖特定模型或 Figma。交给 AI 做设计时，让它先读 [AGENTS.md](AGENTS.md)。能否自动读取文件、保存修改或访问外部产物，取决于所在环境。
 
-把完整的 `SelfLearningDesign` 仓库目录放到对方可以读取的位置，保留子目录与相对路径。再给本轮需求、产品名及必要的产物访问方式。不要分享无关项目的私密资料。只需要移交某个产品时，保留通用文档和该产品所需的依赖，检查缺少的引用并说明范围。
+把完整的 `SelfLearningDesign-Public` 仓库目录放到对方可以读取的位置，保留子目录与相对路径。再给本轮需求、产品名及必要的产物访问方式。不要分享无关项目的私密资料。只需要移交某个产品时，保留通用文档和该产品所需的依赖，检查缺少的引用并说明范围。
 
 可直接复制下面这段，把末行换成本次任务。
 
 ```text
-请从 SelfLearningDesign 仓库根目录的 README.md 和 AGENTS.md 接手。先判断这是产品设计、参考研究还是体系维护。
+请从 SelfLearningDesign-Public 仓库根目录的 README.md 和 AGENTS.md 接手。先判断这是产品设计、参考研究还是体系维护。
 只读相关文档。已有产品先找已确认版本和实际产物，分清用户决定、观察和候选建议。
 已有答案直接沿用，只有影响关键结果的缺口才集中问我。完成后核验受影响范围，写回获准更新的记录。
 如果无法访问文件、执行验证或保存修改，请明确指出。不要把计划写成完成结果。
@@ -185,7 +185,7 @@ SelfLearningDesign/
 
 ## 6. 当前交接与维护记录
 
-原名 codexDesign。后续以 [SelfLearningDesign 仓库](https://github.com/Bluenessdrops/SelfLearningDesign) 为维护源。旧目录仅供历史对照。
+原名 codexDesign。后续以 [SelfLearningDesign-Public 仓库](https://github.com/Bluenessdrops/SelfLearningDesign-Public) 为维护源。旧目录仅供历史对照。
 
 **2026-12-11 · 目录与方法升级**　建立跨领域迁移、素材融合、专属规范、资产管理与三层变量方法，增加六份模板和问题索引。旧版带版本后缀的四份文档改用稳定文件名，原产品模板移到设计模板，各产品改为同名目录下的产品档案。入口以当前目录和文内链接为准。
 

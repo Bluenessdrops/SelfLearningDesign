@@ -1,4 +1,4 @@
-# SelfLearningDesign
+# SelfLearningDesign-Public
 
 [简体中文](README.md) · **English**
 
@@ -12,7 +12,7 @@ A product design methodology built for designers and AI to use together. It reco
 ## Project Architecture
 
 ```text
-SelfLearningDesign/
+SelfLearningDesign-Public/
 ├── README.md             Project overview and user guide (Simplified Chinese)
 ├── README.en.md          Project overview and user guide (English)
 ├── AGENTS.md             Task routing, selective reading, and write-back rules for AI
@@ -78,12 +78,12 @@ Look up validated methods in the [Knowledge Index](设计知识库/知识索引.
 
 The repository uses plain UTF-8 Markdown and does not depend on any single AI model or Figma plugin. When handing a design task to an AI assistant, instruct it to read [AGENTS.md](AGENTS.md) first. Automatic file reading, saving edits, and inspecting external artifacts depend on the capabilities of your current environment.
 
-Place the full `SelfLearningDesign` directory where the assistant can read it, keeping subdirectories and relative paths intact. Provide the current brief, product name, and access to relevant artifacts. Do not share confidential files from unrelated projects. When handing off only one product, retain the shared methodology docs and that product's dependencies, check for missing references, and state the scope.
+Place the full `SelfLearningDesign-Public` directory where the assistant can read it, keeping subdirectories and relative paths intact. Provide the current brief, product name, and access to relevant artifacts. Do not share confidential files from unrelated projects. When handing off only one product, retain the shared methodology docs and that product's dependencies, check for missing references, and state the scope.
 
 You can copy the prompt below directly and replace the last line with your task:
 
 ```text
-Please take over from README.md (or README.en.md) and AGENTS.md at the root of the SelfLearningDesign repository. First determine whether this task is product design, reference research, or system maintenance.
+Please take over from README.md (or README.en.md) and AGENTS.md at the root of the SelfLearningDesign-Public repository. First determine whether this task is product design, reference research, or system maintenance.
 Read only the documents relevant to the task. For an existing product, locate the confirmed baseline and actual artifacts first, and separate user decisions, factual observations, and candidate suggestions.
 Reuse established answers directly; ask me questions together only when missing information would change a key outcome. After finishing, verify the affected scope and write back only approved updates.
 If you cannot read files, run verification, or save edits, state that explicitly. Never report a plan as a completed result.
@@ -185,7 +185,7 @@ The tree below shows optional files for an individual product. Create `产品档
 
 ## 6. Current Handoff & Maintenance Log
 
-Formerly named `codexDesign`; maintained going forward at [Bluenessdrops/SelfLearningDesign](https://github.com/Bluenessdrops/SelfLearningDesign).
+Formerly named `codexDesign`; maintained going forward at [Bluenessdrops/SelfLearningDesign-Public](https://github.com/Bluenessdrops/SelfLearningDesign-Public).
 
 - **2026-12-11 · Directory & Methodology Upgrade:** Established cross-domain transfer, graphic asset fusion, custom project specs, asset management, and three-tier token methods; added six templates and problem indexes; migrated product dossiers into per-product folders. [Hihi](设计档案/产品/Hihi/产品档案.md) and [A.Veliss](设计档案/产品/A.Veliss/产品档案.md) serve as research samples, while [Vincoo](设计档案/产品/Vincoo/产品档案.md) retains two homepage candidates. Executed directly by humans or AI reading Markdown—no required runtime scripts or dependency on external repositories.
 - **2026-12-11 · Aesthetic Self-Reflection & Knowledge Admission:** Added forward/reverse critique, dimensional sampling, blind calibration, and counterexample indexing; expanded calibration materials to 60 core questions and 24 scenario exercises.
