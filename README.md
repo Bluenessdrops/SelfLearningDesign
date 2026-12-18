@@ -210,3 +210,6 @@ SelfLearningDesign/
 - **[UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（Next Level Builder，固定上游版本 [`95b29e8`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/95b29e8302d486bb41278b3e0d3602637d7e059a)）：收录于 [`设计知识库/外部参考/UI-UX-Pro-Max/`](设计知识库/外部参考/UI-UX-Pro-Max/README.md)，包含配色、字体搭配、视觉风格、图标、动效、图表及框架视觉实现参考 CSV 表（技术栈表按视觉相关条目节选，其余保持上游原文）。该子目录独立保留并适用其原有的 **[MIT License](设计知识库/外部参考/UI-UX-Pro-Max/LICENSE)**（`Copyright (c) 2024 Next Level Builder`），逐文件来源与校验值见 [`来源清单.json`](设计知识库/外部参考/UI-UX-Pro-Max/来源清单.json)。
 - **上游元数据与公开规范出处**：上述外部参考目录内包含来自 **[Phosphor Icons](https://github.com/phosphor-icons/core)**（MIT License）的图标名录元数据（[`phosphor-icons-upstream.json`](设计知识库/外部参考/UI-UX-Pro-Max/来源/phosphor-icons-upstream.json)）、来自 **[Google Fonts](https://github.com/google/fonts)** 的字体家族许可目录（[`google-font-licenses.json`](设计知识库/外部参考/UI-UX-Pro-Max/来源/google-font-licenses.json)），以及在 [`data-provenance.json`](设计知识库/外部参考/UI-UX-Pro-Max/来源/data-provenance.json) 中逐项登记的公开可用性与设计规范出处（包括 W3C WCAG / WAI-ARIA、GOV.UK Design System、Ontario Design System、Nielsen Norman Group、Baymard Institute、Vercel Web Interface Guidelines 等）。实际下载或分发具体字体文件、图标资产时，请遵循相应上游资产自身的许可证。
 
+## 阶段交接
+
+续作先查[交接规范](设计规范/跨平台项目交接规范.md)。大批量任务按需查[效率](项目维护/AI设计执行效率规范.md)，中断后先[核实实物](项目维护/任务中断与恢复规范.md)。正式规则和模板可共享，真实项目摘要与复盘只进授权的私有存储。
